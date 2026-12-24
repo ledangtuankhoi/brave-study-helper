@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Brave Study Continue Helper",
+  "version": "1.0.0",
+  "description": "Clicks matching study continue/confirm buttons when a supported pause dialog is visible.",
+  "content_scripts": [
+    {
+      "matches": ["https://YOUR-STUDY-DOMAIN/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {}
+}
